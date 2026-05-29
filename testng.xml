@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="DailyAutomation_2026-05-29" verbose="1">
+    <test name="Wd3ApiTest">
+        <classes>
+            <class name="com.automation.tests.Wd3ApiTest"/>
+        </classes>
+    </test>
+</suite>
